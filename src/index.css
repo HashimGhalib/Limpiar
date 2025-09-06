@@ -1,0 +1,238 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  width: 70%;
+  background-color: #fdfdfd;
+}
+
+body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    min-height: 100vh;
+    padding: 2rem;
+    font-family: "Inter", "Roboto", sans-serif;
+    font-weight: 400;
+    color: #333;
+}
+
+a, a:active {
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #5d6be7;
+}
+
+.App {
+  margin: 3rem;
+  /* width: 100%; */
+}
+
+/* NAVBAR STYLING */
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* LOGO */
+.navbar-logo {
+  height: 40px;
+  width: 40px;
+  color: #5d6be7;
+}
+
+.navbar-brand-name {
+  font-size: 33px;
+}
+
+.btn {
+  padding: 15px 25px;
+  border: none;
+  color: #fff;
+  background-color: #5d6be7;
+  border-radius: 7px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease-out;
+}
+
+.btn:hover {
+  background-color: #525eca;
+}
+
+.btn.nav-btn {
+  padding: 10px 20px;
+}
+
+/* MAIN  */
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 5rem;
+}
+
+.main-header {
+  font-size: 70px;
+  color: #333;
+}
+
+.main-paragraph {
+  font-size: 1.55rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.btn.main-btn {
+  max-width: 170px;
+}
+
+
+/* SERVICES */
+.service-container {
+  margin-top: 8rem;
+}
+
+.service-header {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.service-header.ten__thousand {
+  font-size: 50px;
+  margin-bottom: 0;
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(3, calc(90% / 3));
+  justify-content: space-between;
+  align-items: start;
+  gap: 40px 30px;
+}
+
+.service-item {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  /* max-width: 300px; */
+  width: fit-content;
+}
+
+/* FOR SVGs IN WHAT WE COVER / SERVICE SECTION */
+.service-svg {
+  color: #5d6be7;
+  height: 40px;
+  width: 40px;
+}
+
+/* FOR SVGs IN 10000+ SECTION ONLY */
+.service-svg_10000 {
+    color: #5d6be7;
+    height: 60px;
+    width: 60px;
+}
+
+.service-svg_100000-container {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+}
+
+.service-icon {
+  height: 40px;
+  width: 40px;
+  background-color: #5d6be7;
+  border-radius: 100px;
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.service-icon__number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  color: #fff;
+}
+
+.service-title {
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+.service-title.WWC {
+  margin-top: 0;
+}
+
+.service-paragraph {
+  margin-top: 1rem;
+  font-size: 23px;
+}
+
+.service-paragraph.italic{
+  font-style: italic;
+  font-weight: 600;
+}
+
+.service-four {
+  grid-row: 2/2;
+  grid-column: 2/3;
+
+}
+
+/* WHY LIMPIAR MANAGED SERVICES?  */
+.why_limpiar-div-1 {
+  grid-column: span 2;
+}
+
+.why_limpiar-div-2 {
+  align-self: center;
+}
+
+.why_limpiar-list {
+  margin-left: 1rem;
+}
+
+.why_limpiar-item {
+  font-size: 25px;
+  margin-bottom: 0.5rem;
+}
+
+.why_limpiar-btn {
+  padding: 20px 40px;
+  font-size: 1.3rem;
+  line-height: 1.5;
+  font-weight: 400;
+  border-radius: 10px;
+
+}
+
